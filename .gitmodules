@@ -1,0 +1,12 @@
+[submodule "nano-vllm"]
+	path = nano-vllm
+	url = https://github.com/GeeeekExplorer/nano-vllm.git
+	branch = main
+[submodule "mini-sglang"]
+	path = mini-sglang
+	url = https://github.com/sgl-project/mini-sglang.git
+	branch = main
+[submodule "flashinfer"]
+	path = flashinfer
+	url = https://github.com/flashinfer-ai/flashinfer.git
+	branch = main
